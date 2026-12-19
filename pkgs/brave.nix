@@ -6,11 +6,11 @@
   commandLineArgs ? "",
 }:
 let
-  version = "1.101.66";
-  hash = "012vczvjgzjjmyixshnahz39sxb8zc9nvcm58n9xrxihnz76l31v";
+  version = "1.101.67";
+  hash = "0dka95sl0kvv81j1xx2h3yzip8c5shlmxr1qvbnjmpa7l68my1ic";
 in
 callPackage ./build-brave.nix { } {
   pname = "brave";
   inherit version hash commandLineArgs;
-  url = "https://brave-browser-apt-release.s3.brave.com/pool/main/b/brave-browser/brave-browser_1.101.66_amd64.deb";
+  url = "https://brave-browser-apt-release.s3.brave.com/pool/main/b/brave-browser/brave-browser_1.101.67_amd64.deb";
 }
