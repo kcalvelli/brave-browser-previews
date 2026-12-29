@@ -1,11 +1,11 @@
 { callPackage, fetchurl }:
 let
-  version = "1.104.29";
-  hash = "1gyksph300cj4pahwafi3k6k01ib322clvpp93v0y1g0xjpl59rj";
+  version = "1.104.33";
+  hash = "1scik62smycijrmlwf8rpbz44pv224gpsp5fxxjhv612mwb99bsk";
 in
 callPackage ./build-brave.nix { } {
   pname = "brave-nightly";
   inherit version hash;
-  url = "https://github.com/brave/brave-browser/releases/download/v1.104.29/brave-browser-nightly_1.104.29_amd64.deb";
+  url = "https://github.com/brave/brave-browser/releases/download/v1.104.33/brave-browser-nightly_1.104.33_amd64.deb";
   commandLineArgs = "--enable-features=BraveAIChatAgentProfile";
 }
